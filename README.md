@@ -8,9 +8,20 @@ Two couriers face off on a mountain railway. Hold the high ground, kick off a wa
 
 **For the best experience, play on PC with an Xbox controller.**
 
-[![Switchyard · Download the 25s trailer](media/film.jpg)](https://github.com/SAnber15/afterhours-switchyard/releases/download/showcase/switchyard-trailer.mp4)
+## Trailer
 
-[Download trailer · 25s](https://github.com/SAnber15/afterhours-switchyard/releases/download/showcase/switchyard-trailer.mp4) &nbsp; / &nbsp; [Social cut · 12.67s · landscape](https://github.com/SAnber15/afterhours-switchyard/releases/download/showcase/switchyard-social.mp4) &nbsp; / &nbsp; MP4 · 1080p60
+https://github.com/user-attachments/assets/79c017cf-d1d0-420e-adb5-c2cfbc6f3505
+
+[Download the trailer · 25s · 1080p60 MP4](https://github.com/SAnber15/afterhours-switchyard/releases/download/showcase/switchyard-trailer.mp4)
+
+<details>
+<summary>Watch the social cut · 12.67s · landscape</summary>
+
+https://github.com/user-attachments/assets/b3452478-d2a2-408f-9ce7-cd3f4be46904
+
+[Download the social cut · 1080p60 MP4](https://github.com/SAnber15/afterhours-switchyard/releases/download/showcase/switchyard-social.mp4)
+
+</details>
 
 ## Steal the shot
 
