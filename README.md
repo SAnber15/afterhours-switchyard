@@ -38,7 +38,7 @@ In **Classic**, each player opens with a choice of five cards. Two points take a
 
 ## At the controls
 
-| Action | Xbox controller on PC | Keyboard and mouse |
+| Action | Xbox pad | Keys / mouse |
 | --- | --- | --- |
 | Move / crouch | Left stick or D-pad | A or D / S |
 | Aim | Right stick | Mouse |
@@ -46,7 +46,7 @@ In **Classic**, each player opens with a choice of five cards. Two points take a
 | Fire | RT or X | Left click or F |
 | Block / parry | LT or B | Right click or G |
 | Reload | Click right stick | R |
-| Upgrade lab / builds | Y | E |
+| Lab / builds | Y | E |
 | Pick an upgrade | D-pad and A | Click or keys 1–5 |
 
 One controller and a keyboard also work for a local duel. The controller takes Player 2. Touch controls are available in landscape. You can remap buttons, tune the sticks and enable visual sound cues in **Controls & accessibility**.
